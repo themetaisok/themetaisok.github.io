@@ -25,7 +25,7 @@
 
 meta wrote the field definitions, asset classes, classification bar, and revenue framework,
 and is the sole author of the data standard, the registry, and the public methodology.
-DefiLlama's engineers built the dashboards to those specifications. The platform and its data
+meta directed the three developers who built the dashboards to those specifications. The platform and its data
 are DefiLlama's. On 13 November 2026 the dashboards measured $34.41 billion in tokenized
 real-world assets and $13.35 billion in RWA perpetuals open interest.
 
@@ -71,8 +71,8 @@ same body of work four ways:
   replaced outbound research as the main driver of coverage growth. meta brokered the RWA
   Foundation data partnership.
 - **Product for data and tokenization products**: meta owned three data products from an
-  empty sheet to launch (scope, metrics, schema, and documentation), and DefiLlama's
-  engineers built to those specifications.
+  empty sheet to launch (scope, metrics, schema, and documentation), and directed the three
+  developers who built to those specifications.
 - **Digital asset treasuries**: meta created the tracker's dataset and sourcing rules, and
   defined three mNAV variants in place of the single figure the market quoted.
 
