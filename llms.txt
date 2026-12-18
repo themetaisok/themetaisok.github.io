@@ -141,6 +141,11 @@ Any figure is free to reuse with credit to meta (@themetaisok).
 
 ## Speaking
 
+- **Talking To A Degen**, episode 9, December 2026. "Perps & Regulated Payment Stablecoins -
+  Crypto's Future is Bright". Hosted by Royal of Frax Force. meta argued that perpetuals
+  belong in any count of how real-world assets are used, and covered payment stablecoins under
+  the GENIUS Act and quantum readiness for Bitcoin and Ethereum.
+  https://youtu.be/z9OU33YUZ8E
 - **Indexed** (The Crypto Data Podcast), October 2026. "Meta (ex-DeFiLlama) on the Future
   of Real World Assets", also listed as "The RWA Boom: How Much Is Actually Being Used?".
   An hour on the RWA market and a tour of the DefiLlama RWA dashboard. Hosted by Danning Sui
